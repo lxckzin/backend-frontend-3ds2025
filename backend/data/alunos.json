@@ -1,0 +1,21 @@
+[
+    {
+      "id": 1,
+      "nome": "Henrique Borges",
+      "idade": 17,
+      "curso": "Administração"
+    },
+    {
+      "id": 2,
+      "nome": "Maria Silva",
+      "idade": 20,
+      "curso": "Sistemas de Informação"
+    },
+    {
+      "id": 3,
+      "nome": "João Souza",
+      "idade": 22,
+      "curso": "Engenharia"
+    }
+  ]
+  

@@ -1,0 +1,18 @@
+[
+    {
+      "id": 1,
+      "nome": "Administração",
+      "duracao": "4 anos"
+    },
+    {
+      "id": 2,
+      "nome": "Sistemas de Informação",
+      "duracao": "4 anos"
+    },
+    {
+      "id": 3,
+      "nome": "Engenharia",
+      "duracao": "5 anos"
+    }
+  ]
+  
